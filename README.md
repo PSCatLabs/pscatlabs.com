@@ -10,5 +10,8 @@ The PSCatLabs website: one static page, served by GitHub Pages.
 
 ## Licence
 
-Site code (HTML and CSS) is MIT OR Apache-2.0. Artwork keeps the licence of the repository it comes from.
-The pscat and PSCatLabs names and logos are not licensed for reuse.
+- Site code (HTML and CSS): MIT OR Apache-2.0, at your option (`LICENSE-MIT`, `LICENSE-APACHE`).
+- Original artwork made for this site: CC0-1.0.
+- Artwork copied from other PSCatLabs repositories keeps its licence: pscat gallery renders are CC0-1.0,
+  psanim film stills are MIT OR Apache-2.0.
+- The pscat and PSCatLabs names and logos are not licensed for reuse.
