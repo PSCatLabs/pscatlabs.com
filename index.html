@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PSCatLabs: the picture is a program</title>
+<meta name="description" content="PSCatLabs makes open-source tools for programmable graphics: pscat, a PostScript interpreter in Rust, and psanim, animation written as a program.">
+<meta property="og:title" content="PSCatLabs: the picture is a program">
+<meta property="og:description" content="Open-source tools for programmable graphics: pscat and psanim.">
+<meta property="og:image" content="img/evening_stream.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@pscatlabs">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/mark-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="./"><img src="img/mark-192.png" alt="" width="36" height="36"> PSCatLabs</a>
+  <nav>
+    <a href="#products">Products</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#agents">For agents</a>
+    <a href="https://github.com/PSCatLabs">GitHub</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <h1>The picture is a program.</h1>
+    <p class="lede">PSCatLabs makes open-source tools for programmable graphics. Paintings, films, charts and
+      widgets are short PostScript programs you can read, change and run again, by hand or with an agent.</p>
+    <p class="cta">
+      <a class="button primary" href="https://pscatlabs.github.io/pscat/playground.html">Try pscat in your browser</a>
+      <a class="button" href="#products">See the tools</a>
+    </p>
+  </div>
+  <figure class="hero-art">
+    <a href="https://pscatlabs.github.io/pscat/gallery-evening-stream.html">
+      <img src="img/evening_stream.jpg" alt="Evening Stream: a painted stream with a small waterfall and a lit cabin between autumn trees, under purple dusk clouds." width="1400" height="1031">
+    </a>
+    <figcaption>Evening Stream, a PostScript program rendered by pscat. Every pixel has a program behind it.
+      <a href="https://github.com/PSCatLabs/pscat/blob/v0.8.0/gallery/evening_stream.ps">Read the source</a></figcaption>
+  </figure>
+</section>
+
+<section id="products">
+  <h2>The tools</h2>
+  <div class="cards">
+
+    <article class="card">
+      <p class="tag">Released · 0.8.0</p>
+      <h3>pscat</h3>
+      <p class="line">PostScript for precision and imagination.</p>
+      <p>A PostScript and EPS interpreter written in Rust. It renders to PNG, SVG and PDF from the command line,
+        as a Rust library, in the browser through WebAssembly, and for AI agents through MCP. Its art libraries
+        paint in watercolour and oil, draw in chalk and charcoal, and type on a typewriter.</p>
+      <pre><code>cargo install pscat
+npm install pscat</code></pre>
+      <p class="links">
+        <a href="https://pscatlabs.github.io/pscat/">Docs and gallery</a>
+        <a href="https://github.com/PSCatLabs/pscat">GitHub</a>
+        <a href="https://github.com/PSCatLabs/pscat/releases/tag/v0.8.0">What's new in 0.8.0</a>
+      </p>
+    </article>
+
+    <article class="card">
+      <p class="tag">Released · 0.2.0</p>
+      <h3>psanim</h3>
+      <p class="line">Animation, written as a program.</p>
+      <p>A frame is a function of time. Each film is one PostScript program on the pscat engine, with all of
+        its art libraries, rendered to MP4, WebM, GIF or PNG frames. <strong>psanim widgets</strong> put live
+        programs in the macOS menu bar and in web pages.</p>
+      <p class="note">Downloads for macOS (Apple silicon) and Linux x86_64 (command line only). Video output needs ffmpeg.</p>
+      <p class="links">
+        <a href="https://pscatlabs.github.io/psanim/">Docs and films</a>
+        <a href="https://github.com/PSCatLabs/psanim">GitHub</a>
+        <a href="https://github.com/PSCatLabs/psanim/releases/tag/v0.2.0">Download 0.2.0</a>
+      </p>
+    </article>
+
+    <article class="card">
+      <p class="tag">Live demo</p>
+      <h3>Printshop</h3>
+      <p class="line">Menus and business cards from CSV, in your browser.</p>
+      <p>Rendered on your machine by pscat's WebAssembly build. There's no server and no AI model.</p>
+      <p class="links">
+        <a href="https://pscatlabs.github.io/print-shop/">Open Printshop</a>
+        <a href="https://github.com/PSCatLabs/print-shop">GitHub</a>
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Made with pscat and psanim</h2>
+  <div class="gallery">
+    <a href="https://pscatlabs.github.io/pscat/gallery-time-traveler-memo.html">
+      <img src="img/time_traveler_memo.jpg" alt="A typewritten 1962 memo on aged paper, set in pscat's Typewriter font." loading="lazy">
+      <span>The Man from 2026: a fictional memo in the Typewriter font</span>
+    </a>
+    <a href="https://pscatlabs.github.io/pscat/gallery-chalkboard-lecture.html">
+      <img src="img/chalkboard_lecture.jpg" alt="A three-panel blackboard covered with chalk equations and diagrams." loading="lazy">
+      <span>Chalkboard Lecture</span>
+    </a>
+    <a href="https://pscatlabs.github.io/psanim/gallery.html">
+      <img src="img/psanim-orrery.jpg" alt="Still from Orrery: an ornate clockwork of nested rings with bodies on orbits, on a dark sky." loading="lazy">
+      <span>Orrery, a psanim film</span>
+    </a>
+    <a href="https://pscatlabs.github.io/psanim/gallery.html">
+      <img src="img/psanim-murmuration.jpg" alt="Still from Murmuration: a flock of starlings at dusk." loading="lazy">
+      <span>Murmuration, a psanim film</span>
+    </a>
+    <a href="https://pscatlabs.github.io/psanim/gallery.html">
+      <img src="img/psanim-chalk-proof.jpg" alt="Still from Chalk Proof: a proof of Pythagoras’ theorem drawn on a green chalkboard." loading="lazy">
+      <span>Chalk Proof, a psanim film</span>
+    </a>
+    <a href="https://pscatlabs.github.io/psanim/gallery.html">
+      <img src="img/psanim-tidewater.jpg" alt="Still from Tidewater: a sailboat on still water near a sandy shore at sunset, in soft watercolour." loading="lazy">
+      <span>Tidewater, a psanim film</span>
+    </a>
+  </div>
+  <p class="more"><a href="https://pscatlabs.github.io/pscat/gallery.html">pscat gallery</a> ·
+    <a href="https://pscatlabs.github.io/psanim/gallery.html">psanim films</a></p>
+</section>
+
+<section id="agents">
+  <h2>For agents</h2>
+  <p>pscat ships an MCP server, so an agent can write a program, render it, look at the result and revise.
+    It's listed in the MCP Registry as <code>io.github.PSCatLabs/pscat</code>. Skills that teach agents the
+    craft come with the plugins.</p>
+  <pre><code># Claude Code
+/plugin install pscat --marketplace PSCatLabs/pscat
+
+# Codex
+codex plugin marketplace add PSCatLabs/pscat</code></pre>
+  <p class="links"><a href="https://pscatlabs.github.io/pscat/agents.html">Agent guide</a></p>
+</section>
+
+<section id="community">
+  <h2>Join in</h2>
+  <p>Everything is on GitHub. Ask questions in Discussions, file issues, and send pull requests.
+    AI-assisted contributions are welcome.</p>
+  <p class="links">
+    <a href="https://github.com/PSCatLabs">GitHub</a>
+    <a href="https://github.com/PSCatLabs/pscat/discussions">Discussions</a>
+    <a href="https://x.com/pscatlabs">X @pscatlabs</a>
+  </p>
+</section>
+</main>
+
+<footer>
+  <p>Code is MIT OR Apache-2.0. pscat's gallery programs and renders are CC0. The pscat and PSCatLabs names and
+    logos are not covered by those licences.</p>
+  <p>© 2026 PSCatLabs</p>
+</footer>
+
+</body>
+</html>
