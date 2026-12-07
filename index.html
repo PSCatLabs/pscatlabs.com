@@ -30,8 +30,8 @@
 <section class="hero">
   <div class="hero-text">
     <h1>The picture is a program.</h1>
-    <p class="lede">PSCatLabs makes open-source tools for programmable graphics. Paintings, films, charts and
-      widgets are short PostScript programs you can read, change and run again, by hand or with an agent.</p>
+    <p class="lede">PSCatLabs makes open-source tools for programmable graphics. Every painting, film and widget
+      here is a PostScript program you can read, change and run again, by hand or with an agent.</p>
     <p class="cta">
       <a class="button primary" href="https://pscatlabs.github.io/pscat/playground.html">Try pscat in your browser</a>
       <a class="button" href="#products">See the tools</a>
@@ -132,11 +132,15 @@ npm install pscat</code></pre>
   <p>pscat ships an MCP server, so an agent can write a program, render it, look at the result and revise.
     It's listed in the MCP Registry as <code>io.github.PSCatLabs/pscat</code>. Skills that teach agents the
     craft come with the plugins.</p>
-  <pre><code># Claude Code
+  <pre><code># Install pscat first
+cargo install pscat
+
+# Claude Code
 /plugin install pscat --marketplace PSCatLabs/pscat
 
 # Codex
-codex plugin marketplace add PSCatLabs/pscat</code></pre>
+codex plugin marketplace add PSCatLabs/pscat
+codex plugin add pscat@pscat</code></pre>
   <p class="links"><a href="https://pscatlabs.github.io/pscat/agents.html">Agent guide</a></p>
 </section>
 
@@ -153,8 +157,8 @@ codex plugin marketplace add PSCatLabs/pscat</code></pre>
 </main>
 
 <footer>
-  <p>Code is MIT OR Apache-2.0. pscat's gallery programs and renders are CC0. The pscat and PSCatLabs names and
-    logos are not covered by those licences.</p>
+  <p>pscat and psanim code is MIT OR Apache-2.0. The pscat artwork on this page is CC0 and the psanim stills are
+    MIT OR Apache-2.0. The pscat and PSCatLabs names and logos are not covered by those licences.</p>
   <p>© 2026 PSCatLabs</p>
 </footer>
 
